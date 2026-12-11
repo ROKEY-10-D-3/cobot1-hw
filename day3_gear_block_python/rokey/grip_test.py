@@ -98,8 +98,8 @@ def main(args=None):
         node.get_logger().info(f"Current tool: {tool}; TCP: {tcp}")
         if tool != "Tool Weight":
             request(SetCurrentTool, "tool/set_current_tool", name="Tool Weight")
-        if tcp != "DoutC_GripperDA_v2":
-            request(SetCurrentTcp, "tcp/set_current_tcp", name="DoutC_GripperDA_v2")
+        if tcp != "GripperDA_v1":
+            request(SetCurrentTcp, "tcp/set_current_tcp", name="GripperDA_v1")
 
         node.get_logger().info(f"Moving to joint position: {homej}")
         if movej(homej, vel=VELOCITY, acc=ACC) != 0:

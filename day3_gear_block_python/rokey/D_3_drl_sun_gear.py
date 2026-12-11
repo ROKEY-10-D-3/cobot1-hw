@@ -46,7 +46,7 @@ INSERT_TIMEOUT = 30.0
 MONITOR_INTERVAL = 0.02
 STOP_TIMEOUT = 3.0
 
-TCP_NAME = "DoutC_GripperDA_v2"
+TCP_NAME = "GripperDA_v1"
 TOOL_NAME = "Tool Weight"
 
 
