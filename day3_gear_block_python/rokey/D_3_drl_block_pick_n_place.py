@@ -41,7 +41,7 @@ BACKOFF_ACC = 40
 SCAN_BACKOFF = 3.0
 WAIT_GRIP = 0.5
 N = 9
-TCP_NAME = "DoutC_GripperDA_v2"
+TCP_NAME = "GripperDA_v1"
 TOOL_NAME = "Tool Weight"
 
 

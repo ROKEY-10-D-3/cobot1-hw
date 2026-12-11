@@ -44,7 +44,7 @@ set_accx(1000.0, 322.5)
 gLoop192809417 = 0
 while gLoop192809417 < 1:
     # SetNode
-    set_tcp("DoutC_GripperDA_v2")
+    set_tcp("GripperDA_v1")
     # SetNode
     set_tool("Tool Weight")
     # MoveJNode

@@ -60,7 +60,7 @@ GEAR_ONLY_SUN=1 ros2 run rokey D_3_drl_sun_gear
 ## 최신 파라미터
 
 - 공통 로봇 ID/모델: `dsr01` / `m0609`
-- TCP/툴: `DoutC_GripperDA_v2` / `Tool Weight`
+- TCP/툴: `GripperDA_v1` / `Tool Weight`
 - 블록 측정: 베이스 -Z 목표 힘 8N, 접촉 힘 변화 2.5N, 힘 중단 판정 15N
 - 블록 일반 이동: 150mm/s, 집기·상승 30mm/s, 내려놓기 10mm/s
 - 선기어: 베이스 -Z 최대 1.5mm 단계 이동, 상대 +15°/-15° 회전, 하강 보류 힘 변화 10N, 힘 한계 30N
