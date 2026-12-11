@@ -1,0 +1,2 @@
+run_id,date_kst,reference_commit,mode,measurement_s,transfer_s,total_s,measured_cells,expected_cells,transfer_commands_logged,status,dev_minutes
+2026-12-10-baseline-01,2026-12-10,cf83559,full_sort,143.546,347.811,491.360,9,9,9,sorting_complete_logged,
